@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interview Command Center</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>Interview Command Center</h1>
+  <nav>
+    <a id="link-cloud" target="_blank" rel="noopener">☁ Cloud Glossary</a>
+    <a id="link-cyber" target="_blank" rel="noopener">🛡 Cyber Glossary</a>
+    <a id="link-resume" target="_blank" rel="noopener">📄 Resume</a>
+  </nav>
+</header>
+
+<main>
+  <p class="hint">“Tell me about a time when you…” · type to jump · <kbd>B</kbd> backup story · <kbd>Esc</kbd> close</p>
+  <div id="grid" class="grid"></div>
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <p class="question" id="m-question"></p>
+    <p class="cat" id="m-cat"></p>
+    <h2 id="m-title"></h2>
+    <p class="principles" id="m-principles"></p>
+    <p class="angle" id="m-angle"></p>
+    <dl class="star">
+      <dt>S<span>ituation</span></dt><dd><ul id="m-s"></ul></dd>
+      <dt>T<span>ask</span></dt><dd><ul id="m-t"></ul></dd>
+      <dt>A<span>ction</span></dt><dd><ul id="m-a"></ul></dd>
+      <dt>R<span>esult</span></dt><dd><ul id="m-r"></ul></dd>
+    </dl>
+    <button class="backup" id="m-backup"></button>
+  </div>
+</div>
+
+<script src="stories.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
